@@ -377,3 +377,15 @@ textarea:focus, select:focus { outline: none; border-color: var(--accent); box-s
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition: none !important; animation: none !important; }
 }
+
+a.footer-author {
+  color: inherit;
+  text-decoration: underline;
+  text-decoration-thickness: 1px;
+  text-underline-offset: 3px;
+}
+
+a.footer-author:hover {
+  color: inherit;
+  text-decoration-thickness: 2px;
+}
